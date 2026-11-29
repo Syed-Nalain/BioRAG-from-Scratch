@@ -1,7 +1,7 @@
 # RAG for biomedical research questions, built from scratch
 
 Retrieval-augmented generation over **40,181 PubMed abstracts** (BioASQ mini), with no LangChain, LlamaIndex,
-FAISS, vector database or sentence-transformers library. Chunking, mean pooling, the embedding index, top-k search,
+FAISS, vector database or sentence-transformers library. Chunking, mean pooling, the embedding index, top-k search
 prompt construction and retrieval metrics are hand-written in PyTorch.
 
 > ⚠️ For educational use only. Not medical advice.
